@@ -22,7 +22,7 @@ BEHAVIOR_CN = {'pv': '浏览 pv', 'cart': '加购 cart', 'fav': '收藏 fav', 'b
 
 def setup():
     f = 'DejaVu Sans'
-    for cand in ('Noto Sans CJK SC', 'Noto Serif CJK SC'):
+    for cand in ('Noto Sans CJK SC', 'Noto Sans CJK JP', 'Noto Serif CJK SC', 'Noto Serif CJK JP'):
         if any(cand in x.name for x in font_manager.fontManager.ttflist):
             f = cand
             break
